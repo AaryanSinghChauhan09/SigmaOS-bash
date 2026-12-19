@@ -1,6 +1,6 @@
 ---
 name: sigmaos-bash-maintenance
-description: Maintain SigmaOS-bash (system): SigmaOS integration for Bash shell integration: package management, config deployment, and CLI helpers.
+description: "Maintain SigmaOS-bash (system): SigmaOS integration for Bash shell integration: package management, config deployment, and CLI helpers."
 ---
 
 # SigmaOS-bash Maintenance & Parity Skill
