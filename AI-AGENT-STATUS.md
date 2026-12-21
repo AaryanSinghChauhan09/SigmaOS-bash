@@ -8,10 +8,10 @@ state. Regenerate rather than hand-editing; per-repo truth lives in
 
 - **Component:** SigmaOS-bash
 - **Description:** SigmaOS integration for Bash shell integration: package management, config deployment, and CLI helpers.
-- **Implementation:** Rust crate — 1 source file(s), ~50 LOC
+- **Implementation:** Rust — 1 source file(s), ~50 LOC + 2 shell script(s), ~99 LOC
 - **Language:** shell · **Maturity:** Implemented
 - **Tests:** no `tests/` dir · **CI workflows:** 1
-- **Last commit:** docs: regenerate README with status/consolidation info (2026-12-21)
+- **Last commit:** docs(readme): regenerate — Quick start + What's next sections (2026-12-21)
 - **Working tree:** clean
 
 ## Connection status
