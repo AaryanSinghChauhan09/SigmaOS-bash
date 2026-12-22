@@ -4,7 +4,7 @@ SigmaOS integration for Bash shell integration: package management, config deplo
 
 ## Component contract
 
-- **Provides:** app-manager:bash
+- **Provides:** `app-manager:bash`
 - **Maturity:** Implemented
 - **Language:** shell
 
