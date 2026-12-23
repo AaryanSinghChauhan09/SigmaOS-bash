@@ -60,6 +60,22 @@ Architectural and reliability patterns inspired by mature open-source components
 2. Enforce cryptographic signature + SHA-256/BLAKE3 manifest verification across all build and install pipelines.
 3. Wire reproducible chroot/container builds and QEMU boot/install smoke tests into CI.
 
+### 4.3 Debian-Track Readiness (Debian/Mint-style stability)
+
+On the Debian track, `sigmaos-bash` integration must work with `apt`/`dpkg`-managed systems:
+
+- [ ] Signed `.deb` publish into `trixie-sigmaos` via `SigmaOS-pkgs-deb/scripts/publish-deb.sh` (maintainer GPG key `SIGMAOS_DEB_SIGN_KEY` from CI secrets).
+- [ ] Repo served over HTTPS at `SIGMAOS_DEB_REPO_URL`; referenced when building the Debian live image.
+- [ ] Installed-system verification on clean trixie: `apt install sigmaos-bash`; `piuparts` install/upgrade and `autopkgtest` smoke green in CI.
+- [ ] Bash helpers parse Debian `sources.list`/`.sources` correctly and never invoke pacman on Debian targets.
+
+### 4.4 Maintenance & R&D (Debian-like stability)
+
+- Track Debian `bash` stable releases and backport safe shell semantics compatible with SigmaOS identity.
+- Maintain a compatibility matrix: every bash-builtin/flag vs. Debian reference behavior, with exit-code fidelity notes.
+- Regression watch: run bash integration tests on every Debian point release in CI; record results in `wiki/Regression-matrix.md`.
+- Research: reproducible shell-script builds and deterministic config deployment.
+
 <!-- sigmaos-whats-next:begin -->
 
 ## What's next
