@@ -8,10 +8,10 @@ state. Regenerate rather than hand-editing; per-repo truth lives in
 
 - **Component:** SigmaOS-bash
 - **Description:** SigmaOS integration for Bash shell integration: package management, config deployment, and CLI helpers.
-- **Implementation:** Rust — 1 source file(s), ~50 LOC + 2 shell script(s), ~100 LOC
+- **Implementation:** 2 shell script(s), ~100 LOC
 - **Language:** shell · **Maturity:** Implemented
 - **Tests:** no `tests/` dir · **CI workflows:** 1
-- **Last commit:** docs: add Debian-track readiness and maintenance notes to wiki (2026-12-23)
+- **Last commit:** docs: fix stale build instructions and generated docs (2026-12-23)
 - **Working tree:** clean
 
 ## Connection status
