@@ -22,6 +22,22 @@ AAA + FIRST testing, SigmaOS identity only, GPL-3.0-or-later, and
   `cargo clippy -- -D warnings`, `cargo fmt --check` for Rust crates).
 - Agents must read `.agents/skills/sigmaos-bash-maintenance/SKILL.md` before changing code, tests, manifests, or docs.
 
+## Debian-Track Readiness (Debian/Mint-style stability)
+
+On the Debian track, `sigmaos-bash` integration must work with `apt`/`dpkg`-managed systems:
+
+- [ ] Signed `.deb` publish into `trixie-sigmaos` via `SigmaOS-pkgs-deb/scripts/publish-deb.sh` (maintainer GPG key `SIGMAOS_DEB_SIGN_KEY` from CI secrets).
+- [ ] Repo served over HTTPS at `SIGMAOS_DEB_REPO_URL`; referenced when building the Debian live image.
+- [ ] Installed-system verification on clean trixie: `apt install sigmaos-bash`; `piuparts` install/upgrade and `autopkgtest` smoke green in CI.
+- [ ] Bash helpers parse Debian `sources.list`/`.sources` correctly and never invoke pacman on Debian targets.
+
+## Maintenance & R&D (Debian-like stability)
+
+- Track Debian `bash` stable releases and backport safe shell semantics compatible with SigmaOS identity.
+- Maintain a compatibility matrix: every bash-builtin/flag vs. Debian reference behavior, with exit-code fidelity notes.
+- Regression watch: run bash integration tests on every Debian point release in CI; record results in `wiki/Regression-matrix.md`.
+- Research: reproducible shell-script builds and deterministic config deployment.
+
 ## See Also
 
 - [Home](Home.md)
