@@ -13,7 +13,7 @@ Use this skill whenever modifying `SigmaOS-bash` code, tests, manifests, or docu
 |-------|-------|
 | **Name** | `SigmaOS-bash` |
 | **Kebab** | `bash` |
-| **Description** | SigmaOS integration for Bash shell integration: package management, config deployment, and CLI helpers. |
+| **Description** | Integration for Bash shell integration: package management, config deployment, and CLI helpers. |
 | **Version** | 0.1.0 |
 | **Kind** | component |
 | **Category** | Utilities |
